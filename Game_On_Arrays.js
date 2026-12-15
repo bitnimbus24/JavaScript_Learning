@@ -1,4 +1,3 @@
-
 const prompt = require("prompt-sync")();
 
 // 1. Sum of Array
