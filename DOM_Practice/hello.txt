@@ -1,0 +1,26 @@
+##################  SELECTORS   ######################
+
+let q1= document.getElementById("title")
+console.log(q1)
+
+let q2= document.getElementsByClassName("text")
+console.log(q2)
+
+let q3= document.getElementsByTagName("button")
+console.log(q3)
+
+let q4= document.querySelector("p")
+console.log(q4)
+
+let q5 = document.querySelectorAll("button")
+console.log(q5)
+
+let q6= document.getElementsByTagName("p")
+console.log(q6.length)
+
+for(let i=0;i<q6.length;i++){
+    console.log(q6[i]);
+}
+
+console.log(q3[1])
+
